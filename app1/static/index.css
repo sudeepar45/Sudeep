@@ -1,0 +1,19 @@
+/* General page styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+  background-color: lightblue;
+  color: #333;
+  text-align: left;
+}
+
+h3 {
+  color: #2c3e50;
+  text-align: left;
+}
+
+img{
+  width:50%;
+}
